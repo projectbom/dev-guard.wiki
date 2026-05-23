@@ -11,3 +11,12 @@ It helps reduce:
 * stale context leakage
 * workflow drift
 * oversized AI prompts
+
+Core workflow:
+
+```bash
+dev-guard init
+dev-guard status
+dev-guard "Fix the previous question changing when going back"
+dev-guard done
+```
