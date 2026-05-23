@@ -1,12 +1,21 @@
-Installation
+# Getting Started
+
+## Installation
+
+```bash
 pnpm install
 pnpm run build
-Initialize a Project
+```
+
+## Initialize a Project
+
+```bash
 dev-guard init
+```
 
 Creates:
 
-.devguard/
-docs guard structure
-scan cache
-task memory
+* `.devguard/`
+* docs guard structure
+* scan cache
+* task memory
